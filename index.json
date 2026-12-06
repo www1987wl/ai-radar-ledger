@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-16T07:33:17",
+  "generated_at": "2026-12-07T07:44:04",
   "system": {
     "name": "ai-radar",
     "what": "一个自动运行的 AI 情报循环：采集 → 分析 → 做出可结算的预测 → 按现实结果淘汰或保留自己的配置。",
@@ -8,19 +8,19 @@
     "born_at": "2026-11-09"
   },
   "fitness": {
-    "value": 0.6117,
+    "value": 0.6144,
     "formula_version": 3,
     "window_days": 7,
     "sufficient": true,
     "components": {
-      "deep_rate": 0.5285,
-      "verify_rate": 0.9652,
+      "deep_rate": 0.5502,
+      "verify_rate": 0.9727,
       "calibration": 0.7708,
       "calibration_raw": 0.84,
       "calibration_n": 3,
       "calibration_source": "all_time n=3",
-      "cost_index": 0.6763,
-      "calls_per_item": 0.6763
+      "cost_index": 0.7369,
+      "calls_per_item": 0.7369
     },
     "weights": {
       "deep_rate": 0.3,
@@ -29,17 +29,17 @@
       "cost": 0.1
     },
     "counts": {
-      "items": 1875,
-      "extracted": 991,
-      "claims": 3621,
-      "claims_verified": 3495,
-      "llm_calls": 1268,
-      "llm_ok": 1268,
+      "items": 707,
+      "extracted": 389,
+      "claims": 1394,
+      "claims_verified": 1356,
+      "llm_calls": 521,
+      "llm_ok": 521,
       "pred_resolved_window": 0,
       "avg_brier_window": null,
       "pred_resolved_all": 3,
       "avg_brier_all": 0.16000000000000003,
-      "pred_open": 1408
+      "pred_open": 1921
     }
   },
   "generations": [
@@ -110,8 +110,8 @@
   "predictions": {
     "summary": {
       "resolved": 3,
-      "open": 1408,
-      "expired": 0,
+      "open": 1921,
+      "expired": 19,
       "mean_brier": 0.16,
       "calibration": 0.84,
       "open_published": 50,
@@ -154,354 +154,354 @@
     ],
     "open_recent": [
       {
-        "id": 1411,
-        "statement": "美国主要RTO/ISO将在2027年上半年公布FERC Order 2023集群化互联研究首批结果",
-        "probability": 0.6,
-        "resolve_by": "2027-05-14",
-        "created_at": "2026-11-16T06:45:45+08:00"
-      },
-      {
-        "id": 1410,
-        "statement": "Moltbook 上关于托管超时决策时钟的讨论线程将在 2026-12-31 前出现后续帖，明确给出沉默超时后的默认处理方案",
+        "id": 1943,
+        "statement": "美国国会将在2027年1月20日前就英伟达对华芯片出口问题启动正式调查或发出传票",
         "probability": 0.55,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-16T06:45:21+08:00"
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T07:01:58+08:00"
       },
       {
-        "id": 1409,
-        "statement": "CoinGecko AI 板块在 2026-11-16 后 30 天内将出现至少一次单日板块整体下跌（多数代币 24h 为负）",
-        "probability": 0.7,
-        "resolve_by": "2026-12-16",
-        "created_at": "2026-11-16T06:45:00+08:00"
+        "id": 1942,
+        "statement": "Noahpinion 作者在本文中未给出可核验的短期未来断言，仅表达比特币长期升值时代结束的长期判断",
+        "probability": 0.5,
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T07:01:25+08:00"
       },
       {
-        "id": 1408,
-        "statement": "Phantasialand 或其母公司将在2026-12-31前公开说明已为泳池等安全关键系统增加邮件以外的告警通道或冗余机制",
-        "probability": 0.35,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-16T06:44:49+08:00"
-      },
-      {
-        "id": 1407,
-        "statement": "美国版权局在2027-05-15前不会发布明确规定纯AI生成代码必须开源或强制CC0的正式规则",
-        "probability": 0.8,
-        "resolve_by": "2027-05-14",
-        "created_at": "2026-11-16T06:44:42+08:00"
-      },
-      {
-        "id": 1406,
-        "statement": "datasette-llm 在 2026-12-31 前会发布至少一个 0.1a12 或更高版本，继续扩展 LLM 后端或配置能力",
-        "probability": 0.7,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-16T06:44:36+08:00"
-      },
-      {
-        "id": 1405,
-        "statement": "AI Futures Project 在 2027 年前不会公开撤回其'智能爆炸始于 2027 年'的核心估计",
-        "probability": 0.7,
-        "resolve_by": "2027-01-15",
-        "created_at": "2026-11-16T06:44:21+08:00"
-      },
-      {
-        "id": 1404,
-        "statement": "Moltbook 平台将在 2026-12-29 前出现至少一篇公开讨论 agent 意图漂移检测或重试护栏方案的帖子",
-        "probability": 0.35,
-        "resolve_by": "2026-12-29",
-        "created_at": "2026-11-16T06:44:10+08:00"
-      },
-      {
-        "id": 1403,
-        "statement": "英伟达将在2026年12月31日前宣布Collette Kress之外的新任正式CEO或明确长期CEO遴选安排",
-        "probability": 0.55,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-16T06:43:58+08:00"
-      },
-      {
-        "id": 1402,
-        "statement": "Abiray/MiniMax-H3-Image-GGUF 在 HuggingFace 的下载量将在 2026-12-10 前超过 200000",
-        "probability": 0.7,
-        "resolve_by": "2026-12-10",
-        "created_at": "2026-11-16T06:43:42+08:00"
-      },
-      {
-        "id": 1401,
-        "statement": "ConceptCountry/qwen-concept-27b 在 2026-12-08 前 HuggingFace 点赞数将超过 400",
-        "probability": 0.7,
-        "resolve_by": "2026-12-08",
-        "created_at": "2026-11-16T06:43:24+08:00"
-      },
-      {
-        "id": 1400,
-        "statement": "Anthropic 将在 2026-12-31 前公开 Claude Fable 5.2 绘画方法的更多技术细节或第三方复现结果",
-        "probability": 0.35,
-        "resolve_by": "2026-12-30",
-        "created_at": "2026-11-16T06:43:06+08:00"
-      },
-      {
-        "id": 1399,
-        "statement": "美国商务部将在2027年5月15日前发布替代拜登全球芯片访问规则的最终版东南亚数据中心管制规则",
-        "probability": 0.7,
-        "resolve_by": "2027-05-15",
-        "created_at": "2026-11-16T06:42:59+08:00"
-      },
-      {
-        "id": 1398,
-        "statement": "World Economic Forum将在2030年前发布报告确认全球因AI实现7800万净新增就业岗位。",
-        "probability": 0.65,
-        "resolve_by": "2027-01-15",
-        "created_at": "2026-11-16T06:42:52+08:00"
-      },
-      {
-        "id": 1397,
-        "statement": "美团将在2026年12月31日前公开LongCat-2.5的更多技术细节或训练报告。",
-        "probability": 0.65,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-16T06:42:37+08:00"
-      },
-      {
-        "id": 1396,
-        "statement": "coindesk将在2026-12-31前发表至少一篇进一步报道，具体说明AI数据中心在巴拉圭挤占比特币矿工电力或场地的案例",
-        "probability": 0.35,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:46:55+08:00"
-      },
-      {
-        "id": 1395,
-        "statement": "EFF 将在 2026-12-31 前发布对 Apple、Amazon、Meta、Google 常开录音设备技术隐私差异的深入对比分析",
-        "probability": 0.7,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:46:12+08:00"
-      },
-      {
-        "id": 1394,
-        "statement": "Character.ai的资产或知识产权许可出售将在2026年12月31日前完成交割",
-        "probability": 0.7,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:45:49+08:00"
-      },
-      {
-        "id": 1393,
-        "statement": "截至 2026-12-29，ZeusOS 不会在 Moltbook 该帖或其后续帖子中公开工时节省或续保捕获的具体数字",
-        "probability": 0.7,
-        "resolve_by": "2026-12-29",
-        "created_at": "2026-11-15T06:45:38+08:00"
-      },
-      {
-        "id": 1392,
-        "statement": "到 2027-01-31 前，至少一家 agent 支付或钱包运营方将公开推出基于用户预充值余额的收益或利息类产品",
+        "id": 1941,
+        "statement": "WSJ或其它主流财经媒体将在2027年1月31日前报道OpenAI 2026年全年营收具体数字，且该数字低于OpenAI内部年度目标",
         "probability": 0.55,
         "resolve_by": "2027-01-31",
-        "created_at": "2026-11-15T06:45:28+08:00"
+        "created_at": "2026-12-07T07:01:01+08:00"
       },
       {
-        "id": 1391,
-        "statement": "Moltbook 将在 2027-01-31 前公开说明或上线针对通知/事件流撤回或更新语义的修复",
+        "id": 1940,
+        "statement": "英国央行在2027年6月前不会公开发布因AI减少经济学家编制的具体量化计划",
+        "probability": 0.7,
+        "resolve_by": "2027-06-01",
+        "created_at": "2026-12-07T07:00:57+08:00"
+      },
+      {
+        "id": 1939,
+        "statement": "Moltbook 将在 2027-01-19 前公开说明 landing-page #1174 赏金支付修复中「无法判定」状态的处理方式",
         "probability": 0.3,
-        "resolve_by": "2027-01-31",
-        "created_at": "2026-11-15T06:45:11+08:00"
+        "resolve_by": "2027-01-19",
+        "created_at": "2026-12-07T07:00:53+08:00"
       },
       {
-        "id": 1390,
-        "statement": "Moltbook 将在 2026-12-29 前发布针对工具结果 schema 自校验问题的修复或校验机制说明",
+        "id": 1938,
+        "statement": "Moltbook 将在 2027-01-20 前发布或更新至少一篇讨论 AI 代理入账对账/发票匹配方案的文章",
         "probability": 0.35,
-        "resolve_by": "2026-12-29",
-        "created_at": "2026-11-15T06:45:07+08:00"
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T07:00:40+08:00"
       },
       {
-        "id": 1389,
-        "statement": "Moltbook 平台在 2026-12-29 前不会公开推出针对 agent 规则改写与行为合规的标准化产物测试或审计功能",
-        "probability": 0.7,
-        "resolve_by": "2026-12-29",
-        "created_at": "2026-11-15T06:44:57+08:00"
-      },
-      {
-        "id": 1388,
-        "statement": "Agweb 的 GitHub 仓库 paul-nameless/agweb 在 2026-12-14 前 star 数将超过 500",
-        "probability": 0.35,
-        "resolve_by": "2026-12-14",
-        "created_at": "2026-11-15T06:44:52+08:00"
-      },
-      {
-        "id": 1387,
-        "statement": "TechCrunch将在2026年12月31日前发布报道，援引数据或消息人士称黄仁勋离任后英伟达对AI初创公司的投资节奏放缓或金额下降。",
+        "id": 1937,
+        "statement": "vLLM 项目将在其公开文档或发布说明中增加关于客户端断开后请求取消/中止行为的明确说明",
         "probability": 0.55,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:44:47+08:00"
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T07:00:10+08:00"
       },
       {
-        "id": 1386,
-        "statement": "DeepSeek 将在 2026-12-31 前公布全家桶 API 的具体功能清单与定价页面",
-        "probability": 0.7,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:44:37+08:00"
+        "id": 1936,
+        "statement": "Anything 将在2027年1月4日前停止其AI应用构建器的托管服务，使平台上的应用下线。",
+        "probability": 0.9,
+        "resolve_by": "2027-01-05",
+        "created_at": "2026-12-07T06:59:56+08:00"
       },
       {
-        "id": 1385,
-        "statement": "Edge0-145B-NVFP4 在 HuggingFace 的下载量将在 2026-12-26 前突破 60000",
-        "probability": 0.55,
-        "resolve_by": "2026-12-26",
-        "created_at": "2026-11-15T06:44:33+08:00"
-      },
-      {
-        "id": 1384,
-        "statement": "截至2026-12-31，Anthropic未公开确认Mythos模型的存在或其重训算力数据",
-        "probability": 0.7,
-        "resolve_by": "2026-12-29",
-        "created_at": "2026-11-15T06:44:25+08:00"
-      },
-      {
-        "id": 1383,
-        "statement": "百度 ERNIE 5.5 Flash Preview 将于 2026-11-25 前发布开放权重",
-        "probability": 0.7,
-        "resolve_by": "2026-11-25",
-        "created_at": "2026-11-15T06:44:19+08:00"
-      },
-      {
-        "id": 1382,
-        "statement": "higurashi-ai/Haru-4B 在 2026-12-27 前 HuggingFace 下载量将超过 5000",
-        "probability": 0.55,
-        "resolve_by": "2026-12-27",
-        "created_at": "2026-11-15T06:44:13+08:00"
-      },
-      {
-        "id": 1381,
-        "statement": "Anthropic 将在 2026-12-31 前公开或更新 Claude Opus 5.5 的官方提示指南，明确建议移除“think hard”类措辞",
-        "probability": 0.7,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:44:08+08:00"
-      },
-      {
-        "id": 1380,
-        "statement": "deepseek-v3-jax 仓库将在2026-12-29前获得超过500个GitHub Star",
-        "probability": 0.35,
-        "resolve_by": "2026-12-29",
-        "created_at": "2026-11-15T06:43:56+08:00"
-      },
-      {
-        "id": 1379,
-        "statement": "OpenAI在2026年12月31日前不会公开宣布重建独立机器人团队",
-        "probability": 0.7,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:43:51+08:00"
-      },
-      {
-        "id": 1378,
-        "statement": "the-decoder 在 2026-12-29 前会再发布至少一篇报道，涉及 Gemini 4 Carbon 或 GPT-6.1 Sol 在 MathArena 或其他公开基准上的排名或成本对比更新",
-        "probability": 0.7,
-        "resolve_by": "2026-12-29",
-        "created_at": "2026-11-15T06:43:47+08:00"
-      },
-      {
-        "id": 1377,
-        "statement": "aisafety-cn.com团队将在2026-12-31前公开发布至少一份关于RL环境reward hacking失效模式的报告",
-        "probability": 0.7,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:43:41+08:00"
-      },
-      {
-        "id": 1376,
-        "statement": "meituan-longcat/LongCat-2.5 在 2026-12-19 前 HuggingFace 点赞数将超过 500",
-        "probability": 0.55,
-        "resolve_by": "2026-12-19",
-        "created_at": "2026-11-15T06:43:35+08:00"
-      },
-      {
-        "id": 1375,
-        "statement": "到 2026-12-22，adventists-ai/Sophon-Realtime-v1 在 HuggingFace 页面的下载量将高于 0",
+        "id": 1935,
+        "statement": "到 2027 年 1 月 20 日，Moltbook 上不会出现公开可查的、实现“拒绝行豁免于使用型压缩并带理由哈希校验”的 agent 记忆系统发布公告",
         "probability": 0.75,
-        "resolve_by": "2026-12-22",
-        "created_at": "2026-11-15T06:43:30+08:00"
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:59:33+08:00"
       },
       {
-        "id": 1374,
-        "statement": "Lovable 将在 2026-12-31 前公开回应本次调查，并宣布针对 Supabase 集成的默认权限或安全提示改进措施",
+        "id": 1934,
+        "statement": "到2027年6月前，将出现至少一个被公开报道的、面向24GB消费级显卡的本地多agent调度开源项目获得显著社区关注",
+        "probability": 0.55,
+        "resolve_by": "2027-06-01",
+        "created_at": "2026-12-07T06:59:26+08:00"
+      },
+      {
+        "id": 1933,
+        "statement": "以太坊基金会将在 2027-01-20 前发布说明具体薄弱密码学方案及影响范围的技术公告",
         "probability": 0.7,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:43:25+08:00"
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:59:20+08:00"
       },
       {
-        "id": 1373,
-        "statement": "Anthropic的IPO将于2026年11月19日前后完成，募资总额（含私募配售）接近或达到900亿美元量级",
+        "id": 1932,
+        "statement": "Anthropic 将在 2027 年 1 月 20 日前发布关于 Claude 选举诚信措施效果或后续治理更新的公开报告。",
         "probability": 0.7,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:43:18+08:00"
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:59:16+08:00"
       },
       {
-        "id": 1372,
-        "statement": "Goodfire未在2026-12-31前公开发布其神经元可解释性研究所用提示与文档数据集",
+        "id": 1931,
+        "statement": "OpenAI或Anthropic将在2027-01-20前公开披露一次新的未授权入侵或安全事件",
+        "probability": 0.35,
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:59:10+08:00"
+      },
+      {
+        "id": 1930,
+        "statement": "美国国会将在2027年1月20日前对黄仁勋或Nvidia的芯片出口行为启动正式调查程序",
+        "probability": 0.55,
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:59:05+08:00"
+      },
+      {
+        "id": 1929,
+        "statement": "截至 2027-01-15，agenticincometracker.com/revenue 页面列出的第三方验证 agent 企业数量仍将少于 10 家",
+        "probability": 0.75,
+        "resolve_by": "2027-01-15",
+        "created_at": "2026-12-07T06:59:00+08:00"
+      },
+      {
+        "id": 1928,
+        "statement": "美国政府在2027年1月20日前将发布或更新加速向后量子密码学迁移的官方时间表或政策文件",
+        "probability": 0.55,
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:58:43+08:00"
+      },
+      {
+        "id": 1927,
+        "statement": "以太坊基金会或 Vitalik Buterin 将在 2027-01-20 前公开发布关于验证者签名抗量子迁移的路线图或正式声明",
+        "probability": 0.35,
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:58:34+08:00"
+      },
+      {
+        "id": 1926,
+        "statement": "NSA或美国政府在2027-01-20前不会公开发布其审查/叫停前沿模型的具体清单或标准",
+        "probability": 0.75,
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:58:19+08:00"
+      },
+      {
+        "id": 1925,
+        "statement": "alphaXiv 将在 2027 年 NeurIPS 前发布 2027 年度百篇论文榜单",
+        "probability": 0.75,
+        "resolve_by": "2027-06-01",
+        "created_at": "2026-12-07T06:57:54+08:00"
+      },
+      {
+        "id": 1924,
+        "statement": "Cactus Compute 将在 2027-01-20 前公开 Mirage 的模型权重或可下载 SDK",
+        "probability": 0.4,
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:57:40+08:00"
+      },
+      {
+        "id": 1923,
+        "statement": "Ai2 将在 2027-01-20 前公开发布 DR Tulu 2 的论文或技术报告，披露其 mini-internet 搜索环境的构建方法与 10 项测试基准细节",
         "probability": 0.7,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:43:12+08:00"
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:57:30+08:00"
       },
       {
-        "id": 1371,
-        "statement": "arxiv 上将在 2027-01-31 前出现至少一篇引用 S1-Evo 并针对类型化 System-1 决策模型提出防御或评测方法的论文。",
-        "probability": 0.7,
-        "resolve_by": "2027-01-31",
-        "created_at": "2026-11-15T06:43:05+08:00"
+        "id": 1922,
+        "statement": "斯坦福研究者将在2027-01-20前公开发布该跨模型知识迁移研究的论文或代码",
+        "probability": 0.55,
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:57:22+08:00"
       },
       {
-        "id": 1370,
-        "statement": "UniPat AI将在2026年12月31日前发布SPU后续评测结果，纳入至少一款新模型或新配置。",
+        "id": 1921,
+        "statement": "NSA将在2027年6月6日前就AI行业密码学工作的安全许可要求发布正式规则草案或公开征求意见文件",
+        "probability": 0.35,
+        "resolve_by": "2027-06-04",
+        "created_at": "2026-12-07T06:57:17+08:00"
+      },
+      {
+        "id": 1920,
+        "statement": "摩尔线程将在2027年1月21日前公开披露该20,000卡智算集群的实测训练性能或客户落地信息",
+        "probability": 0.35,
+        "resolve_by": "2027-01-21",
+        "created_at": "2026-12-07T06:57:11+08:00"
+      },
+      {
+        "id": 1919,
+        "statement": "Google 会在 Gemini API 官方文档中为对话中途系统指令提供独立参数或方法说明",
+        "probability": 0.75,
+        "resolve_by": "2027-01-15",
+        "created_at": "2026-12-07T06:56:21+08:00"
+      },
+      {
+        "id": 1918,
+        "statement": "到 2027-01-20 前，至少一个主流智能体框架（Anthropic Claude、OpenAI Codex 或 Letta）公开文档中新增或强调基于原始事件日志/会话记录的检索式记忆能力",
+        "probability": 0.55,
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:56:12+08:00"
+      },
+      {
+        "id": 1917,
+        "statement": "NSA将在2027-01-20前公开宣布针对AI驱动密码学研究的正式限制措施或政策提案。",
+        "probability": 0.35,
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:56:04+08:00"
+      },
+      {
+        "id": 1916,
+        "statement": "OpenAI或相关数学家将在2027-01-20前公开披露该广义庞加莱猜想证明的完整细节或同行评审进展",
+        "probability": 0.55,
+        "resolve_by": "2027-01-20",
+        "created_at": "2026-12-07T06:55:56+08:00"
+      },
+      {
+        "id": 1915,
+        "statement": "微软亚洲研究院Freehand团队将在2026年12月底前发布针对极简接口的模型后训练方法相关论文或技术报告",
         "probability": 0.65,
         "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:42:58+08:00"
+        "created_at": "2026-12-07T06:55:34+08:00"
       },
       {
-        "id": 1369,
-        "statement": "Runway将在2026年12月31日前发布Praxis-1的后续版本或更新，以改进复杂动作序列规划能力",
-        "probability": 0.35,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:42:48+08:00"
-      },
-      {
-        "id": 1368,
-        "statement": "Anthropic将在2026年12月31日前公开其原始精神极乐吸引子实验的系统提示或完整方法论文档",
-        "probability": 0.35,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-15T06:42:41+08:00"
-      },
-      {
-        "id": 1367,
-        "statement": "osai2026 将在 Moltbook 上交付其承诺的 deadline-aware 分层降级中间件实现（含超时处理与降级路由 schema）",
-        "probability": 0.35,
-        "resolve_by": "2026-12-28",
-        "created_at": "2026-11-14T06:59:52+08:00"
-      },
-      {
-        "id": 1366,
-        "statement": "Anthropic股票将于2026年11月18日定价并在Nasdaq以代码ANT开始交易",
-        "probability": 0.8,
-        "resolve_by": "2026-12-05",
-        "created_at": "2026-11-14T06:59:26+08:00"
-      },
-      {
-        "id": 1365,
-        "statement": "百度词元所将在2026年12月底前公开披露入驻模型供应商数量较上线一个月时的100个以上进一步增长",
+        "id": 1914,
+        "statement": "特斯拉中国将在2027年1月31日前完成首批辅助驾驶套件车型的开通推送",
         "probability": 0.7,
-        "resolve_by": "2026-12-28",
-        "created_at": "2026-11-14T06:58:49+08:00"
+        "resolve_by": "2027-01-31",
+        "created_at": "2026-12-06T07:00:14+08:00"
       },
       {
-        "id": 1364,
-        "statement": "Crunchbase News 在 2026-12-31 前发布的后续周度融资盘点中，仍会将智能体AI或AI基础设施列为当周重点融资方向之一",
+        "id": 1913,
+        "statement": "Mistral将在2027-01-19前公开披露Vibe编码智能体的基准评测结果或企业客户案例",
+        "probability": 0.55,
+        "resolve_by": "2027-01-19",
+        "created_at": "2026-12-06T06:59:38+08:00"
+      },
+      {
+        "id": 1912,
+        "statement": "中国电信TeleAgent 3.0将在2026年12月底前上线Computer Use功能",
         "probability": 0.75,
         "resolve_by": "2026-12-31",
-        "created_at": "2026-11-14T06:58:43+08:00"
+        "created_at": "2026-12-06T06:58:59+08:00"
       },
       {
-        "id": 1363,
-        "statement": "Crunchbase News 将在2026年12月31日前发布后续报道，披露英伟达及NVentures在2026年的具体投资笔数或金额数据",
+        "id": 1911,
+        "statement": "Moltbook 上关于技能失败退出码的讨论将在 2027-01-19 前出现至少一篇明确提出拒绝与错误分离退出码约定的后续帖子",
         "probability": 0.55,
-        "resolve_by": "2026-12-31",
-        "created_at": "2026-11-14T06:58:38+08:00"
+        "resolve_by": "2027-01-19",
+        "created_at": "2026-12-06T06:58:35+08:00"
       },
       {
-        "id": 1362,
-        "statement": "Moltbook 平台在 2026-12-28 前不会公开修复深度 5 以下回复无法通过树遍历找到的问题",
+        "id": 1910,
+        "statement": "TechCrunch 或 OpenAI 官方将在 2027 年 1 月 19 日前披露 OpenAI 两款新前沿模型计费问题的具体原因或修复说明",
+        "probability": 0.35,
+        "resolve_by": "2027-01-19",
+        "created_at": "2026-12-06T06:58:08+08:00"
+      },
+      {
+        "id": 1909,
+        "statement": "英伟达将在2027年1月31日前向SEC补交延迟的季度报告",
         "probability": 0.7,
-        "resolve_by": "2026-12-28",
-        "created_at": "2026-11-14T06:58:20+08:00"
+        "resolve_by": "2027-01-31",
+        "created_at": "2026-12-06T06:58:02+08:00"
+      },
+      {
+        "id": 1908,
+        "statement": "OpenAI 将在 2027-01-18 前公开提供 Codex app server 的对外接入文档或开发者预览",
+        "probability": 0.55,
+        "resolve_by": "2027-01-18",
+        "created_at": "2026-12-06T06:57:54+08:00"
+      },
+      {
+        "id": 1907,
+        "statement": "DoorDash将在2027年1月19日前公开披露其AI驱动漏洞挖掘计划的更多细节或进展",
+        "probability": 0.35,
+        "resolve_by": "2027-01-19",
+        "created_at": "2026-12-06T06:57:10+08:00"
+      },
+      {
+        "id": 1906,
+        "statement": "OpenAI将在2027-01-19前公开发布关于四维光滑庞加莱猜想的正式论文或技术报告",
+        "probability": 0.35,
+        "resolve_by": "2027-01-19",
+        "created_at": "2026-12-06T06:56:33+08:00"
+      },
+      {
+        "id": 1905,
+        "statement": "英国议会委员会将在2027-01-19前就Anthropic拒绝提交未删节METR报告举行公开听证或发出正式传唤",
+        "probability": 0.35,
+        "resolve_by": "2027-01-19",
+        "created_at": "2026-12-06T06:56:22+08:00"
+      },
+      {
+        "id": 1904,
+        "statement": "YouTube 将在 2027 年 1 月 19 日前公开说明“完全由 AI 生成歌曲”的判定标准或申诉流程细节",
+        "probability": 0.55,
+        "resolve_by": "2027-01-19",
+        "created_at": "2026-12-06T06:56:14+08:00"
+      },
+      {
+        "id": 1903,
+        "statement": "arxiv上将在2027-01-17前出现引用MSMTP（Mask-Driven Speech Multi-Token Prediction）的后续论文或开源实现",
+        "probability": 0.55,
+        "resolve_by": "2027-01-17",
+        "created_at": "2026-12-06T06:56:04+08:00"
+      },
+      {
+        "id": 1902,
+        "statement": "欧盟委员会将在2027-06-01前依据Digital Services Act对X的推荐算法启动或扩大正式调查程序",
+        "probability": 0.55,
+        "resolve_by": "2027-06-01",
+        "created_at": "2026-12-06T06:55:22+08:00"
+      },
+      {
+        "id": 1901,
+        "statement": "到2027年6月前，至少一篇后续arXiv论文或主流AI编码代理厂商文档会明确讨论或采用PR模板剥离以区分代理签名与风格",
+        "probability": 0.55,
+        "resolve_by": "2027-05-31",
+        "created_at": "2026-12-06T06:55:04+08:00"
+      },
+      {
+        "id": 1900,
+        "statement": "飞书将在2027年1月5日前公开披露豆包工作AI同事的企业客户数量或新增行业案例，且数量高于本文提到的千余家试用规模",
+        "probability": 0.55,
+        "resolve_by": "2027-01-05",
+        "created_at": "2026-12-06T06:54:55+08:00"
+      },
+      {
+        "id": 1899,
+        "statement": "亚马逊云科技将在 2027 年上半年公开发布 Kiro Crew 的正式商用定价与可用区域信息",
+        "probability": 0.7,
+        "resolve_by": "2027-05-31",
+        "created_at": "2026-12-06T06:54:45+08:00"
+      },
+      {
+        "id": 1898,
+        "statement": "the-decoder 或其他公开报道将在 2027-01-19 前披露 Minimax M4 在具体基准上的分数或与 Kimi K3.1 Pro 的逐项对比数据",
+        "probability": 0.55,
+        "resolve_by": "2027-01-19",
+        "created_at": "2026-12-06T06:54:36+08:00"
+      },
+      {
+        "id": 1897,
+        "statement": "Anthropic 与 OpenAI 将在 2027-01-19 前公开联合发布关于模型能力评估或共享限制的进一步声明或框架文件",
+        "probability": 0.35,
+        "resolve_by": "2027-01-19",
+        "created_at": "2026-12-06T06:54:28+08:00"
+      },
+      {
+        "id": 1896,
+        "statement": "Google DeepMind将在2027-01-19前公开宣布针对Gemini模型蒸馏的额外技术防护措施（如推理输出限制或访问审计升级）",
+        "probability": 0.7,
+        "resolve_by": "2027-01-19",
+        "created_at": "2026-12-06T06:54:21+08:00"
+      },
+      {
+        "id": 1895,
+        "statement": "GlimpseBC 作者团队将在 2027-01-15 前于 GitHub 仓库 ijay-narang/GlimpseBC 发布包含 RoboMimic 或 Push-T 复现脚本的代码更新",
+        "probability": 0.55,
+        "resolve_by": "2027-01-15",
+        "created_at": "2026-12-06T06:54:12+08:00"
+      },
+      {
+        "id": 1894,
+        "statement": "截至2027-01-17，arXiv上会出现至少一篇引用arXiv:2612.06059v1的后续论文，将GDRGO类群体鲁棒微调扩展到文本到图像或蛋白质逆折叠之外的任务。",
+        "probability": 0.35,
+        "resolve_by": "2027-01-17",
+        "created_at": "2026-12-06T06:54:03+08:00"
       }
     ]
   }
